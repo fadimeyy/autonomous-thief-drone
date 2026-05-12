@@ -1,0 +1,4 @@
+airsim
+opencv-python
+numpy
+ultralytics

@@ -1,0 +1,24 @@
+============================================================
+BİTİRME PROJESİ - YOLO PERFORMANS TESTİ
+============================================================
+
+1. GENEL İSTATİSTİKLER
+------------------------------------------------------------
+Toplam Resim: 33
+Toplam Tespit: 27
+Resim Başına Ortalama: 0.82 kişi
+
+2. PERFORMANS METRİKLERİ
+------------------------------------------------------------
+Ortalama İşlem Süresi: 70.67ms
+FPS: 14.1
+
+3. TESPİT PERFORMANSI
+------------------------------------------------------------
+Ortalama Güven Skoru: 0.647
+Precision@0.5: 81.5%
+
+4. MODEL BİLGİLERİ
+------------------------------------------------------------
+Model: yolov8n.pt
+Confidence Threshold: 0.4

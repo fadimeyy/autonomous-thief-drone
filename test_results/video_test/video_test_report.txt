@@ -1,0 +1,495 @@
+============================================================
+GELİŞTİRİLMİŞ HIRSIZ TESPİT SONUÇLARI
+============================================================
+
+Toplam Frame: 3113
+Süre: 153.0s
+Tespit Oranı: 31.8%
+Hırsız Tespit Oranı: 53.6%
+Farklı Track: 84
+Farklı Hırsız: 62
+
+TRACK DETAYLARI:
+------------------------------------------------------------
+
+Track #0:
+  Frames: 177
+  Avg: 1.499 m/s (5.4 km/h)
+  Max: 5.137 m/s (18.5 km/h)
+  🎯 HIRSIZ!
+
+Track #1:
+  Frames: 202
+  Avg: 0.902 m/s (3.2 km/h)
+  Max: 5.049 m/s (18.2 km/h)
+  🎯 HIRSIZ!
+
+Track #2:
+  Frames: 105
+  Avg: 0.057 m/s (0.2 km/h)
+  Max: 0.804 m/s (2.9 km/h)
+
+Track #3:
+  Frames: 90
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)
+
+Track #4:
+  Frames: 190
+  Avg: 1.397 m/s (5.0 km/h)
+  Max: 10.481 m/s (37.7 km/h)
+  🎯 HIRSIZ!
+
+Track #5:
+  Frames: 201
+  Avg: 0.942 m/s (3.4 km/h)
+  Max: 7.895 m/s (28.4 km/h)
+  🎯 HIRSIZ!
+
+Track #6:
+  Frames: 223
+  Avg: 2.243 m/s (8.1 km/h)
+  Max: 18.483 m/s (66.5 km/h)
+  🎯 HIRSIZ!
+
+Track #7:
+  Frames: 91
+  Avg: 1.354 m/s (4.9 km/h)
+  Max: 23.652 m/s (85.1 km/h)
+
+Track #8:
+  Frames: 90
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)
+
+Track #9:
+  Frames: 91
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)
+
+Track #10:
+  Frames: 205
+  Avg: 1.228 m/s (4.4 km/h)
+  Max: 8.594 m/s (30.9 km/h)
+  🎯 HIRSIZ!
+
+Track #11:
+  Frames: 132
+  Avg: 1.170 m/s (4.2 km/h)
+  Max: 14.350 m/s (51.7 km/h)
+  🎯 HIRSIZ!
+
+Track #12:
+  Frames: 116
+  Avg: 0.502 m/s (1.8 km/h)
+  Max: 4.189 m/s (15.1 km/h)
+  🎯 HIRSIZ!
+
+Track #13:
+  Frames: 187
+  Avg: 0.336 m/s (1.2 km/h)
+  Max: 3.907 m/s (14.1 km/h)
+
+Track #14:
+  Frames: 155
+  Avg: 0.914 m/s (3.3 km/h)
+  Max: 6.217 m/s (22.4 km/h)
+  🎯 HIRSIZ!
+
+Track #15:
+  Frames: 151
+  Avg: 1.048 m/s (3.8 km/h)
+  Max: 5.191 m/s (18.7 km/h)
+  🎯 HIRSIZ!
+
+Track #16:
+  Frames: 90
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)
+
+Track #17:
+  Frames: 90
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)
+
+Track #18:
+  Frames: 111
+  Avg: 1.205 m/s (4.3 km/h)
+  Max: 5.680 m/s (20.4 km/h)
+  🎯 HIRSIZ!
+
+Track #19:
+  Frames: 90
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)
+
+Track #20:
+  Frames: 258
+  Avg: 3.466 m/s (12.5 km/h)
+  Max: 22.742 m/s (81.9 km/h)
+  🎯 HIRSIZ!
+
+Track #21:
+  Frames: 172
+  Avg: 1.638 m/s (5.9 km/h)
+  Max: 13.810 m/s (49.7 km/h)
+  🎯 HIRSIZ!
+
+Track #22:
+  Frames: 96
+  Avg: 0.741 m/s (2.7 km/h)
+  Max: 12.895 m/s (46.4 km/h)
+  🎯 HIRSIZ!
+
+Track #23:
+  Frames: 207
+  Avg: 0.492 m/s (1.8 km/h)
+  Max: 5.000 m/s (18.0 km/h)
+  🎯 HIRSIZ!
+
+Track #24:
+  Frames: 163
+  Avg: 1.359 m/s (4.9 km/h)
+  Max: 15.286 m/s (55.0 km/h)
+  🎯 HIRSIZ!
+
+Track #25:
+  Frames: 148
+  Avg: 2.619 m/s (9.4 km/h)
+  Max: 15.310 m/s (55.1 km/h)
+  🎯 HIRSIZ!
+
+Track #26:
+  Frames: 254
+  Avg: 0.972 m/s (3.5 km/h)
+  Max: 10.323 m/s (37.2 km/h)
+  🎯 HIRSIZ!
+
+Track #27:
+  Frames: 126
+  Avg: 2.632 m/s (9.5 km/h)
+  Max: 18.461 m/s (66.5 km/h)
+  🎯 HIRSIZ!
+
+Track #28:
+  Frames: 189
+  Avg: 2.079 m/s (7.5 km/h)
+  Max: 46.716 m/s (168.2 km/h)
+  🎯 HIRSIZ!
+
+Track #29:
+  Frames: 96
+  Avg: 0.770 m/s (2.8 km/h)
+  Max: 7.387 m/s (26.6 km/h)
+
+Track #30:
+  Frames: 104
+  Avg: 4.226 m/s (15.2 km/h)
+  Max: 54.079 m/s (194.7 km/h)
+  🎯 HIRSIZ!
+
+Track #31:
+  Frames: 90
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)
+
+Track #32:
+  Frames: 192
+  Avg: 2.107 m/s (7.6 km/h)
+  Max: 13.296 m/s (47.9 km/h)
+  🎯 HIRSIZ!
+
+Track #33:
+  Frames: 136
+  Avg: 1.986 m/s (7.2 km/h)
+  Max: 21.308 m/s (76.7 km/h)
+  🎯 HIRSIZ!
+
+Track #34:
+  Frames: 219
+  Avg: 1.851 m/s (6.7 km/h)
+  Max: 15.292 m/s (55.0 km/h)
+  🎯 HIRSIZ!
+
+Track #35:
+  Frames: 265
+  Avg: 1.352 m/s (4.9 km/h)
+  Max: 9.412 m/s (33.9 km/h)
+  🎯 HIRSIZ!
+
+Track #36:
+  Frames: 153
+  Avg: 1.269 m/s (4.6 km/h)
+  Max: 12.352 m/s (44.5 km/h)
+  🎯 HIRSIZ!
+
+Track #37:
+  Frames: 91
+  Avg: 1.180 m/s (4.2 km/h)
+  Max: 20.619 m/s (74.2 km/h)
+  🎯 HIRSIZ!
+
+Track #38:
+  Frames: 147
+  Avg: 0.729 m/s (2.6 km/h)
+  Max: 14.610 m/s (52.6 km/h)
+  🎯 HIRSIZ!
+
+Track #39:
+  Frames: 144
+  Avg: 2.026 m/s (7.3 km/h)
+  Max: 19.788 m/s (71.2 km/h)
+  🎯 HIRSIZ!
+
+Track #40:
+  Frames: 158
+  Avg: 3.582 m/s (12.9 km/h)
+  Max: 17.002 m/s (61.2 km/h)
+  🎯 HIRSIZ!
+
+Track #41:
+  Frames: 152
+  Avg: 1.721 m/s (6.2 km/h)
+  Max: 10.482 m/s (37.7 km/h)
+  🎯 HIRSIZ!
+
+Track #42:
+  Frames: 131
+  Avg: 2.419 m/s (8.7 km/h)
+  Max: 23.463 m/s (84.5 km/h)
+  🎯 HIRSIZ!
+
+Track #43:
+  Frames: 94
+  Avg: 0.151 m/s (0.5 km/h)
+  Max: 1.140 m/s (4.1 km/h)
+  🎯 HIRSIZ!
+
+Track #44:
+  Frames: 94
+  Avg: 0.023 m/s (0.1 km/h)
+  Max: 0.254 m/s (0.9 km/h)
+
+Track #45:
+  Frames: 106
+  Avg: 3.215 m/s (11.6 km/h)
+  Max: 17.527 m/s (63.1 km/h)
+  🎯 HIRSIZ!
+
+Track #46:
+  Frames: 189
+  Avg: 1.699 m/s (6.1 km/h)
+  Max: 13.403 m/s (48.3 km/h)
+  🎯 HIRSIZ!
+
+Track #47:
+  Frames: 169
+  Avg: 2.821 m/s (10.2 km/h)
+  Max: 21.931 m/s (79.0 km/h)
+  🎯 HIRSIZ!
+
+Track #48:
+  Frames: 139
+  Avg: 0.896 m/s (3.2 km/h)
+  Max: 8.411 m/s (30.3 km/h)
+  🎯 HIRSIZ!
+
+Track #49:
+  Frames: 112
+  Avg: 0.855 m/s (3.1 km/h)
+  Max: 6.883 m/s (24.8 km/h)
+  🎯 HIRSIZ!
+
+Track #50:
+  Frames: 117
+  Avg: 0.058 m/s (0.2 km/h)
+  Max: 0.265 m/s (1.0 km/h)
+
+Track #51:
+  Frames: 90
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)
+
+Track #52:
+  Frames: 146
+  Avg: 0.464 m/s (1.7 km/h)
+  Max: 3.395 m/s (12.2 km/h)
+  🎯 HIRSIZ!
+
+Track #53:
+  Frames: 114
+  Avg: 2.219 m/s (8.0 km/h)
+  Max: 19.595 m/s (70.5 km/h)
+  🎯 HIRSIZ!
+
+Track #54:
+  Frames: 90
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)
+
+Track #55:
+  Frames: 91
+  Avg: 1.127 m/s (4.1 km/h)
+  Max: 19.549 m/s (70.4 km/h)
+  🎯 HIRSIZ!
+
+Track #56:
+  Frames: 116
+  Avg: 2.067 m/s (7.4 km/h)
+  Max: 18.599 m/s (67.0 km/h)
+  🎯 HIRSIZ!
+
+Track #57:
+  Frames: 241
+  Avg: 2.728 m/s (9.8 km/h)
+  Max: 17.303 m/s (62.3 km/h)
+  🎯 HIRSIZ!
+
+Track #58:
+  Frames: 93
+  Avg: 0.800 m/s (2.9 km/h)
+  Max: 8.506 m/s (30.6 km/h)
+  🎯 HIRSIZ!
+
+Track #59:
+  Frames: 94
+  Avg: 0.244 m/s (0.9 km/h)
+  Max: 2.940 m/s (10.6 km/h)
+
+Track #60:
+  Frames: 112
+  Avg: 0.903 m/s (3.3 km/h)
+  Max: 6.636 m/s (23.9 km/h)
+
+Track #61:
+  Frames: 115
+  Avg: 2.516 m/s (9.1 km/h)
+  Max: 13.916 m/s (50.1 km/h)
+  🎯 HIRSIZ!
+
+Track #62:
+  Frames: 142
+  Avg: 2.644 m/s (9.5 km/h)
+  Max: 49.946 m/s (179.8 km/h)
+  🎯 HIRSIZ!
+
+Track #63:
+  Frames: 92
+  Avg: 1.660 m/s (6.0 km/h)
+  Max: 18.423 m/s (66.3 km/h)
+  🎯 HIRSIZ!
+
+Track #64:
+  Frames: 188
+  Avg: 1.482 m/s (5.3 km/h)
+  Max: 13.536 m/s (48.7 km/h)
+  🎯 HIRSIZ!
+
+Track #65:
+  Frames: 136
+  Avg: 3.420 m/s (12.3 km/h)
+  Max: 53.701 m/s (193.3 km/h)
+  🎯 HIRSIZ!
+
+Track #66:
+  Frames: 102
+  Avg: 3.863 m/s (13.9 km/h)
+  Max: 36.552 m/s (131.6 km/h)
+  🎯 HIRSIZ!
+
+Track #67:
+  Frames: 96
+  Avg: 2.277 m/s (8.2 km/h)
+  Max: 14.472 m/s (52.1 km/h)
+  🎯 HIRSIZ!
+
+Track #68:
+  Frames: 90
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)
+
+Track #69:
+  Frames: 99
+  Avg: 0.311 m/s (1.1 km/h)
+  Max: 2.295 m/s (8.3 km/h)
+  🎯 HIRSIZ!
+
+Track #70:
+  Frames: 90
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)
+
+Track #71:
+  Frames: 91
+  Avg: 0.206 m/s (0.7 km/h)
+  Max: 3.598 m/s (13.0 km/h)
+  🎯 HIRSIZ!
+
+Track #72:
+  Frames: 102
+  Avg: 2.386 m/s (8.6 km/h)
+  Max: 26.996 m/s (97.2 km/h)
+  🎯 HIRSIZ!
+
+Track #73:
+  Frames: 90
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)
+
+Track #74:
+  Frames: 106
+  Avg: 0.461 m/s (1.7 km/h)
+  Max: 2.883 m/s (10.4 km/h)
+  🎯 HIRSIZ!
+
+Track #75:
+  Frames: 93
+  Avg: 0.026 m/s (0.1 km/h)
+  Max: 0.331 m/s (1.2 km/h)
+  🎯 HIRSIZ!
+
+Track #76:
+  Frames: 314
+  Avg: 0.810 m/s (2.9 km/h)
+  Max: 6.747 m/s (24.3 km/h)
+  🎯 HIRSIZ!
+
+Track #77:
+  Frames: 91
+  Avg: 1.605 m/s (5.8 km/h)
+  Max: 27.873 m/s (100.3 km/h)
+  🎯 HIRSIZ!
+
+Track #78:
+  Frames: 116
+  Avg: 3.448 m/s (12.4 km/h)
+  Max: 17.702 m/s (63.7 km/h)
+  🎯 HIRSIZ!
+
+Track #79:
+  Frames: 147
+  Avg: 2.623 m/s (9.4 km/h)
+  Max: 14.152 m/s (50.9 km/h)
+  🎯 HIRSIZ!
+
+Track #80:
+  Frames: 74
+  Avg: 5.272 m/s (19.0 km/h)
+  Max: 14.021 m/s (50.5 km/h)
+  🎯 HIRSIZ!
+
+Track #81:
+  Frames: 43
+  Avg: 0.870 m/s (3.1 km/h)
+  Max: 5.059 m/s (18.2 km/h)
+
+Track #82:
+  Frames: 42
+  Avg: 2.370 m/s (8.5 km/h)
+  Max: 14.405 m/s (51.9 km/h)
+  🎯 HIRSIZ!
+
+Track #83:
+  Frames: 38
+  Avg: 0.000 m/s (0.0 km/h)
+  Max: 0.000 m/s (0.0 km/h)

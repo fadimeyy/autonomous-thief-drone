@@ -1,0 +1,40 @@
+============================================================
+BİTİRME PROJESİ - GERÇEK TEST SONUÇLARI
+(Manuel Ekran Görüntülerinden - Mevcut Model)
+============================================================
+
+YOLO DETECTION SONUÇLARI
+------------------------------------------------------------
+Model: yolov8n.pt
+Confidence Threshold: 0.4
+
+
+0-10m:
+  Tespit Oranı: 100.0%
+  Ortalama Güven: 0.68
+  Tespit Sayısı: 2
+
+10-20m:
+  Tespit Oranı: 100.0%
+  Ortalama Güven: 0.43
+  Tespit Sayısı: 2
+
+20-30m:
+  Tespit Oranı: 100.0%
+  Ortalama Güven: 0.67
+  Tespit Sayısı: 14
+
+30-40m:
+  Tespit Oranı: 100.0%
+  Ortalama Güven: 0.65
+  Tespit Sayısı: 6
+
+40+m:
+  Tespit Oranı: 100.0%
+  Ortalama Güven: 0.58
+  Tespit Sayısı: 2
+
+Genel:
+  FPS: 13.5
+  İşlem Süresi: 74.2ms
+  Toplam Tespit: 26

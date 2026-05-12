@@ -1,0 +1,323 @@
+{
+  "summary": {
+    "total_frames": 33,
+    "total_detections": 27,
+    "avg_people_per_frame": 0.8181818181818182,
+    "avg_processing_time_ms": 70.67379806980942,
+    "min_processing_time_ms": 48.63691329956055,
+    "max_processing_time_ms": 171.36621475219727,
+    "fps": 14.149515482558762,
+    "avg_confidence": 0.6471167085347352,
+    "min_confidence": 0.41915932297706604,
+    "max_confidence": 0.8729973435401917,
+    "precision_at_05": 81.48148148148148,
+    "confidence_distribution": {
+      "high": 3,
+      "medium": 16,
+      "low": 8
+    }
+  },
+  "all_detections": [
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124251.png",
+      "detection_id": 1,
+      "confidence": 0.8729973435401917,
+      "bbox": [
+        925,
+        594,
+        1011,
+        762
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124259.png",
+      "detection_id": 1,
+      "confidence": 0.8440706729888916,
+      "bbox": [
+        1157,
+        605,
+        1241,
+        764
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124259.png",
+      "detection_id": 2,
+      "confidence": 0.7703874111175537,
+      "bbox": [
+        1044,
+        534,
+        1068,
+        602
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124259.png",
+      "detection_id": 3,
+      "confidence": 0.7626880407333374,
+      "bbox": [
+        322,
+        536,
+        349,
+        610
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124259.png",
+      "detection_id": 4,
+      "confidence": 0.4962678551673889,
+      "bbox": [
+        742,
+        506,
+        767,
+        563
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124304.png",
+      "detection_id": 1,
+      "confidence": 0.7200338840484619,
+      "bbox": [
+        494,
+        564,
+        523,
+        641
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124304.png",
+      "detection_id": 2,
+      "confidence": 0.717662513256073,
+      "bbox": [
+        877,
+        549,
+        905,
+        650
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124310.png",
+      "detection_id": 1,
+      "confidence": 0.5111241340637207,
+      "bbox": [
+        842,
+        531,
+        865,
+        596
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124310.png",
+      "detection_id": 2,
+      "confidence": 0.5017022490501404,
+      "bbox": [
+        874,
+        537,
+        897,
+        596
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124347.png",
+      "detection_id": 1,
+      "confidence": 0.6905680894851685,
+      "bbox": [
+        32,
+        563,
+        63,
+        700
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124347.png",
+      "detection_id": 2,
+      "confidence": 0.6671121120452881,
+      "bbox": [
+        32,
+        599,
+        62,
+        698
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124404.png",
+      "detection_id": 1,
+      "confidence": 0.6508451104164124,
+      "bbox": [
+        398,
+        554,
+        435,
+        665
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124404.png",
+      "detection_id": 2,
+      "confidence": 0.41915932297706604,
+      "bbox": [
+        763,
+        487,
+        793,
+        536
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124432.png",
+      "detection_id": 1,
+      "confidence": 0.4325982630252838,
+      "bbox": [
+        815,
+        599,
+        834,
+        650
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124432.png",
+      "detection_id": 2,
+      "confidence": 0.42118555307388306,
+      "bbox": [
+        566,
+        546,
+        582,
+        581
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124441.png",
+      "detection_id": 1,
+      "confidence": 0.6127228140830994,
+      "bbox": [
+        1077,
+        684,
+        1111,
+        780
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124441.png",
+      "detection_id": 2,
+      "confidence": 0.545749306678772,
+      "bbox": [
+        693,
+        602,
+        710,
+        657
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124537.png",
+      "detection_id": 1,
+      "confidence": 0.6380327939987183,
+      "bbox": [
+        971,
+        684,
+        1016,
+        774
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124636.png",
+      "detection_id": 1,
+      "confidence": 0.6363892555236816,
+      "bbox": [
+        708,
+        387,
+        750,
+        466
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124636.png",
+      "detection_id": 2,
+      "confidence": 0.491597443819046,
+      "bbox": [
+        914,
+        244,
+        937,
+        297
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124707.png",
+      "detection_id": 1,
+      "confidence": 0.8116416931152344,
+      "bbox": [
+        677,
+        404,
+        736,
+        524
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124713.png",
+      "detection_id": 1,
+      "confidence": 0.7867828607559204,
+      "bbox": [
+        42,
+        555,
+        132,
+        720
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124728.png",
+      "detection_id": 1,
+      "confidence": 0.688112199306488,
+      "bbox": [
+        466,
+        399,
+        489,
+        458
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124733.png",
+      "detection_id": 1,
+      "confidence": 0.6101435422897339,
+      "bbox": [
+        301,
+        425,
+        333,
+        518
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124741.png",
+      "detection_id": 1,
+      "confidence": 0.7667911052703857,
+      "bbox": [
+        594,
+        651,
+        642,
+        785
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124813.png",
+      "detection_id": 1,
+      "confidence": 0.7374314069747925,
+      "bbox": [
+        97,
+        457,
+        127,
+        552
+      ]
+    },
+    {
+      "image": "Ekran görüntüsü 2026-01-09 124813.png",
+      "detection_id": 2,
+      "confidence": 0.6683541536331177,
+      "bbox": [
+        862,
+        439,
+        882,
+        493
+      ]
+    }
+  ],
+  "model_info": {
+    "model": "yolov8n.pt",
+    "confidence_threshold": 0.4
+  }
+}
